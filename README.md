@@ -33,19 +33,7 @@
 | HeroSMS | 独立管理短信国家与订单参数 |
 | 协议授权 | 隔离运行的协议授权工作台 |
 
-## 架构
-
-```mermaid
-flowchart LR
-    UI["Vue 3 / Vite"] --> API["FastAPI"]
-    API --> DB["MongoDB"]
-    API --> ROXY["RoxyBrowser Local API"]
-    API --> MAIL["Mailbox providers"]
-    API --> PAY["Payment workers"]
-    API --> SMS["SMS providers"]
-    HUB["MailCom Hub"] --> IMAP["mail.com IMAP"]
-    API --> HUB
-```
+## 服务地址
 
 所有服务默认绑定回环地址：
 
