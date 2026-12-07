@@ -21,7 +21,7 @@ import { useAppStore } from '@/stores/app'
 import { countryLabel } from '@/services/countries'
 import type { EmailSource } from '@/types'
 
-const QQ_GROUP_NUMBER = '1084913983'
+const QQ_GROUP_NUMBER = '1139440802'
 
 const store = useAppStore()
 const requestedCount = ref<number | undefined>(1)

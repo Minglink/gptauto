@@ -27,7 +27,7 @@ const collapsed = ref(false)
 const communityDialogVisible = ref(false)
 let healthTimer: ReturnType<typeof setInterval> | undefined
 
-const QQ_GROUP_NUMBER = '1084913983'
+const QQ_GROUP_NUMBER = '1139440802'
 
 const pageTitle = computed(() => String(route.meta.title ?? '启动界面'))
 const mongoStatusLabel = computed(() => {
